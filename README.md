@@ -61,3 +61,7 @@ Both pins must be high at boot, which suits active-low wiring.
 ## Serial
 
 Logs at 115200 baud as `$INFO,module,message`, `$DEBUG,...` and `$ERROR,...`.
+
+## License
+
+MIT – see [LICENSE](LICENSE).
